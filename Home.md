@@ -9,5 +9,5 @@ The !coverage command takes any number of types as parameters, meant to represen
 ### Description
 The !mon command uses a Levenshtein distance formula and searches for approximate matches in the **pokemonname** column in the **pokemon** table and the **pokemonnickname** in the **pokemonnickname** table to fetch a unique record that most closely matches the name. The **pokemonnickname** table is used to help diversify the names by which a pokemon can be searched and retrieved. For example, the user can fetch the pokemon record with the name "Nidoran (Female)" by the parameters' levenshtein proximity to that string as well as to "Nidoran-F" - and many other pokemon names are assisted in this way through this table. After it finds a match, the bot then gathers the data for its output from other tables by using that pokemon's unique identifier: it grabs move levels, leveling rate, evolution information, and so on.
 ### Model Snippet
-
+![[Pokemon BST data model](https://github.com/brdy1/brdybot/blob/main/screens/PokemonBST.png)](https://github.com/brdy1/brdybot/blob/main/screens/PokemonBST.png)
 # Bot Data Structure
